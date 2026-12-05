@@ -1,0 +1,3 @@
+npm ci: falhou por falta de rede e pacotes ausentes em cache (ENOTCACHED).
+npm run build: vite: not found.
+Build e lint reais pendentes.

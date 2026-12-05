@@ -1,0 +1,146 @@
+
+> Forzara@1.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: decimal brasileiro, zero e seis casas
+ok 1 - decimal brasileiro, zero e seis casas
+  ---
+  duration_ms: 1.8568
+  type: 'test'
+  ...
+# Subtest: validação de quantidade e preço rejeita números inválidos
+ok 2 - validação de quantidade e preço rejeita números inválidos
+  ---
+  duration_ms: 0.330769
+  type: 'test'
+  ...
+# Subtest: IDs inteiros e limites
+ok 3 - IDs inteiros e limites
+  ---
+  duration_ms: 0.286742
+  type: 'test'
+  ...
+# Subtest: entrada envia apenas parâmetros oficiais e aceita preço zero
+ok 4 - entrada envia apenas parâmetros oficiais e aceita preço zero
+  ---
+  duration_ms: 3.445786
+  type: 'test'
+  ...
+# Subtest: saída FEFO e descarte explícito
+ok 5 - saída FEFO e descarte explícito
+  ---
+  duration_ms: 0.237318
+  type: 'test'
+  ...
+# Subtest: ajuste exige lote e aceita contagem física zero
+ok 6 - ajuste exige lote e aceita contagem física zero
+  ---
+  duration_ms: 0.308545
+  type: 'test'
+  ...
+# Subtest: venda agrega produtos, ordena IDs e não transmite preço fornecido pelo cliente
+ok 7 - venda agrega produtos, ordena IDs e não transmite preço fornecido pelo cliente
+  ---
+  duration_ms: 0.341415
+  type: 'test'
+  ...
+# Subtest: venda rejeita pedido vazio, quantidade zero ou fracionada
+ok 8 - venda rejeita pedido vazio, quantidade zero ou fracionada
+  ---
+  duration_ms: 0.200032
+  type: 'test'
+  ...
+# Subtest: datas de filtro inclusivas, sem UTC deslocar o dia
+ok 9 - datas de filtro inclusivas, sem UTC deslocar o dia
+  ---
+  duration_ms: 0.799616
+  type: 'test'
+  ...
+# Subtest: CSV mantém aspas, separador e neutraliza fórmulas
+ok 10 - CSV mantém aspas, separador e neutraliza fórmulas
+  ---
+  duration_ms: 0.713526
+  type: 'test'
+  ...
+# Subtest: normalização canônica de payload não altera ordem de arrays
+ok 11 - normalização canônica de payload não altera ordem de arrays
+  ---
+  duration_ms: 0.246963
+  type: 'test'
+  ...
+# Subtest: ausência de CMV e valores zero são distintos
+ok 12 - ausência de CMV e valores zero são distintos
+  ---
+  duration_ms: 13.200976
+  type: 'test'
+  ...
+# Subtest: resposta confirmada encerra a pendência
+ok 13 - resposta confirmada encerra a pendência
+  ---
+  duration_ms: 2.080067
+  type: 'test'
+  ...
+# Subtest: timeout preserva UUID após recarregar e retry usa mesmo payload
+ok 14 - timeout preserva UUID após recarregar e retry usa mesmo payload
+  ---
+  duration_ms: 0.600896
+  type: 'test'
+  ...
+# Subtest: payload diferente não pode substituir tentativa incerta
+ok 15 - payload diferente não pode substituir tentativa incerta
+  ---
+  duration_ms: 0.334584
+  type: 'test'
+  ...
+# Subtest: consulta de operação existente recupera confirmação
+ok 16 - consulta de operação existente recupera confirmação
+  ---
+  duration_ms: 0.264969
+  type: 'test'
+  ...
+# Subtest: consulta vazia não descarta identificador
+ok 17 - consulta vazia não descarta identificador
+  ---
+  duration_ms: 0.244399
+  type: 'test'
+  ...
+# Subtest: erro SQL definitivo da primeira tentativa libera correção
+ok 18 - erro SQL definitivo da primeira tentativa libera correção
+  ---
+  duration_ms: 0.214153
+  type: 'test'
+  ...
+# Subtest: erro definitivo após timeout mantém identificação conservadoramente
+ok 19 - erro definitivo após timeout mantém identificação conservadoramente
+  ---
+  duration_ms: 0.330458
+  type: 'test'
+  ...
+# Subtest: separação entre usuários e tipo de operação
+ok 20 - separação entre usuários e tipo de operação
+  ---
+  duration_ms: 0.215836
+  type: 'test'
+  ...
+# Subtest: bloqueia duplo clique simultâneo
+ok 21 - bloqueia duplo clique simultâneo
+  ---
+  duration_ms: 6.571719
+  type: 'test'
+  ...
+# Subtest: não descarta pendência se o servidor não confirmar resultado
+ok 22 - não descarta pendência se o servidor não confirmar resultado
+  ---
+  duration_ms: 0.638563
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 96.980932

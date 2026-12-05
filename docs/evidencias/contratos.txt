@@ -1,0 +1,5 @@
+
+> Forzara@1.0.0 check:contracts
+> node tests/check-contracts.mjs
+
+Contratos: 20/20 views integradas; 29 arquivos de código verificados; dependências/lock consistentes.
